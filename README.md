@@ -24,11 +24,7 @@ An analog electronics-based sound source detection system designed to identify t
 The microphone sensors capture incoming sound signals from different directions. These signals are amplified and filtered using the LM324. The LM339 comparator stage compares the signal levels to determine the dominant direction. The latch stores the detected output, which is represented through directional LEDs.
 
 ## Circuit Design
-See the `Schematic` folder for the circuit diagram and source files.
-
-## PCB Design
-See the `PCB` folder for the PCB layout and manufacturing files, if applicable.
-
+Schematic has been uploaded
 
 ## Future Improvements
 - Improved directional accuracy.
